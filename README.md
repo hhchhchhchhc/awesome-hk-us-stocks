@@ -219,6 +219,8 @@ df['VWAP'] = ta.vwap(df['high'], df['low'], df['close'], df['volume'])
 
 ### ML库与框架
 
+https://github.com/huanghanchi/awesome-production-machine-learning
+
 | 名称 | 用途 | 说明 |
 |------|------|------|
 | [scikit-learn](https://scikit-learn.org/) | 传统ML | 分类、回归、聚类 |
