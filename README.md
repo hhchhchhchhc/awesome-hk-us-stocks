@@ -7,9 +7,6 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/your-repo/awesome-hk-us-stocks/graphs/commit-activity)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/your-repo/awesome-hk-us-stocks/main/banner.png" alt="Awesome HK US Stocks" width="600">
-</p>
 
 ## 📋 目录
 
@@ -577,9 +574,6 @@ def multi_factor_strategy(df):
 
 感谢所有贡献者和开源社区！
 
-<a href="https://github.com/your-repo/awesome-hk-us-stocks/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=your-repo/awesome-hk-us-stocks" />
-</a>
 
 ---
 
